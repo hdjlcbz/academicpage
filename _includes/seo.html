@@ -1,19 +1,17 @@
 <!-- begin SEO -->
-{% if site.url %}
-  {% assign seo_url = site.url %}
-{% endif %}
-{% assign seo_url = seo_url | default: site.github.url %}
+{% assign canonical_path = page.url | replace: "index.html", "" | prepend: site.baseurl %}
+{% assign canonical_url = canonical_path | prepend: site.url %}
 
-{% if site.url %}
-  {% assign canonical_url = page.url | replace: "index.html", "" | prepend: site.url %}
-{% endif %}
-
-<title>{{ site.title }} - Homepage</title>
+<title>{{ page.title | default: site.title | strip_html | escape_once }}</title>
 
 {% assign seo_description = page.description | default: page.excerpt | default: site.description %}
 {% if seo_description %}
   {% assign seo_description = seo_description | markdownify | strip_html | strip_newlines | escape_once %}
 {% endif %}
+
+<meta name="description" content="{{ seo_description }}">
+<meta name="author" content="Xingxue Shi">
+<meta name="robots" content="index, follow">
 
 {% assign seo_author = page.author | default: page.author[0] | default: site.author[0] %}
 {% if seo_author %}
@@ -30,17 +28,38 @@
 {% endif %}
 
 <meta property="og:locale" content="en">
+<meta property="og:type" content="profile">
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{{ site.title }}">
+<meta property="og:title" content="{{ page.title | default: site.title | strip_html | escape_once }}">
+<meta property="og:description" content="{{ seo_description }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<meta property="profile:first_name" content="Xingxue">
+<meta property="profile:last_name" content="Shi">
+<link rel="canonical" href="{{ canonical_url }}">
 
-{% if seo_url %}
-  <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
-  <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
-{% endif %}
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ page.title | default: site.title | strip_html | escape_once }}">
+<meta name="twitter:description" content="{{ seo_description }}">
 
-{% if page.excerpt %}
-  <meta property="og:description" content="{{ seo_description }}">
-{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Xingxue Shi",
+  "alternateName": "石兴学",
+  "url": "{{ canonical_url }}",
+  "image": "{{ site.url }}{{ site.baseurl }}/{{ site.author.avatar }}",
+  "jobTitle": "PhD Student",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Harbin Institute of Technology"
+  },
+  "sameAs": [
+    "{{ site.author.googlescholar }}",
+    "https://github.com/{{ site.author.github }}"
+  ]
+}
+</script>
 
 {% if site.twitter.username %}
   <meta name="twitter:site" content="@{{ site.twitter.username | replace: "@", "" }}">

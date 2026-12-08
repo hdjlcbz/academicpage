@@ -1,7 +1,7 @@
 ---
 permalink: /
-title: "Xingxue Shi(石兴学)"
-excerpt: ""
+title: "Xingxue Shi | PhD Student at HIT-SCIR"
+description: "Academic homepage of Xingxue Shi (石兴学), a PhD student at Harbin Institute of Technology researching tactile embodied intelligence, reinforcement learning, and world models."
 author_profile: true
 redirect_from:
   - /about/
