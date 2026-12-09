@@ -24,7 +24,6 @@ My Google Scholar profile is here: [Google Scholar](https://scholar.google.com/c
 
 - *2026.11*: Our work **NereidVLA: Learning to Understand and Navigate the Underwater World** is now available on [arXiv](https://arxiv.org/abs/2611.24864).
 - *2026.09*: We're excited to share **Heron-World Model**! [Blog](https://scalabot.noetixrobotics.com/blog/wm)
-- *2026.07*: This homepage is being updated into a clean English academic site.
 
 <span class="anchor" id="education"></span>
 
