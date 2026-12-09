@@ -23,7 +23,7 @@ My Google Scholar profile is here: [Google Scholar](https://scholar.google.com/c
 # News
 
 - *2026.11*: Our work **NereidVLA: Learning to Understand and Navigate the Underwater World** is now available on [arXiv](https://arxiv.org/abs/2611.24864).
-- *2026.09*: We're excited to share **Heron-World Model**! [Video](https://channels.weixin.qq.com/finder-preview/pages/sph?id=A1qLzxQlTN)
+- *2026.09*: We're excited to share **Heron-World Model**! [Blog](https://scalabot.noetixrobotics.com/blog/wm)
 - *2026.07*: This homepage is being updated into a clean English academic site.
 
 <span class="anchor" id="education"></span>
@@ -44,7 +44,7 @@ My Google Scholar profile is here: [Google Scholar](https://scholar.google.com/c
 
 # Projects
 
-- **Heron-World Model** [Blog Link](https://scalabot.noetixrobotics.com/blog) Work during Noetix Robotics.
+- **Heron-World Model** [Blog Link](https://scalabot.noetixrobotics.com/blog/wm) Work during Noetix Robotics.
 - **3DViT** [Project link](https://mp.weixin.qq.com/s/baqnOgUPaGc-S3IXpn4M7g) Work during Li Auto.
 
 <span class="anchor" id="publications"></span>
