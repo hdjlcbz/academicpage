@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Xingxue Shi | PhD Student at HIT-SCIR"
+title: "Xingxue Shi | Academic Homepage"
 author_profile: true
 redirect_from:
   - /about/
