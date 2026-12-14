@@ -15,7 +15,7 @@ My research interests include **tactile embodied intelligence**, **reinforcement
 
 I have been invited to review for **ICML** and **IEEE Robotics and Automation Letters (RA-L)**.
 
-My Google Scholar profile is here: [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=YVD1Y-EAAAAJ).
+I am open to long-term research collaborations. If you share my interest in helping robots perform delicate manipulation tasks with smooth, precise motions, please email me at [xxshi@ir.hit.edu.cn](mailto:xxshi@ir.hit.edu.cn).
 
 <span class="anchor" id="news"></span>
 
