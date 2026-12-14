@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Xingxue Shi | PhD Student at Harbin Institute of Technology"
-description              : "Academic homepage of Xingxue Shi (石兴学), a PhD student at HIT-SCIR working on tactile embodied intelligence, reinforcement learning, and world models."
+description              : ""
 url                      : "https://hdjlcbz.github.io"
 repository               : "hdjlcbz/academicpage"
 baseurl                  : "/academicpage"

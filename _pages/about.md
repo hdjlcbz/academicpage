@@ -1,7 +1,6 @@
 ---
 permalink: /
 title: "Xingxue Shi | PhD Student at HIT-SCIR"
-description: "Academic homepage of Xingxue Shi (石兴学), a PhD student at Harbin Institute of Technology researching tactile embodied intelligence, reinforcement learning, and world models."
 author_profile: true
 redirect_from:
   - /about/
@@ -51,5 +50,5 @@ My Google Scholar profile is here: [Google Scholar](https://scholar.google.com/c
 # Publications
 
 - **[NereidVLA: Learning to Understand and Navigate the Underwater World](https://arxiv.org/abs/2611.24864)**<br>
-  Chenjie Zhao, Zhiliang Zhu, Quan Chen, Yuquan Xue, **Xingxue Shi**, Puyue Wang, Zhiqiang Zhao, Kangye Zheng, Boyang Xu, Mingwei Lin, and Dejun Li.<br>
+  Chenjie Zhao, Zhiliang Zhu, Quan Chen, Yuquan Xue, **Xingxue Shi**, et al.<br>
   *arXiv preprint, 2026.*
