@@ -36,7 +36,7 @@ My Google Scholar profile is here: [Google Scholar](https://scholar.google.com/c
 # Experience
 
 - *2026.07 - Now*, **Noetix Robotics**, Embodied Intelligence Research Institute, World Model Algorithm Intern, Beijing
-- *2025.11 - 2026.07*, **Li Auto**, Foundation Models, Large Model Algorithm Intern, Beijing
+- *2025.11 - 2026.07*, **Li Auto**, Foundation Models, Large Language Model Algorithm Intern, Beijing
 
 <span class="anchor" id="projects"></span>
 
