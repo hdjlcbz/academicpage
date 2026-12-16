@@ -21,7 +21,7 @@ I am open to long-term research collaborations. If you share my interest in help
 
 # News
 
-- *2026.12*: We released **[Heron-WorldRUA](https://mp.weixin.qq.com/s/eE1jM-Jo39Ldqvs17Jwm2w)**, which placed **1st** on the official RoboDojo-Agent leaderboard with an average score of **85.87** (excluding Open tasks).
+- *2026.12*: We released **[Heron-WorldRUA](https://mp.weixin.qq.com/s/eE1jM-Jo39Ldqvs17Jwm2w)**, which ranked **1st** on the official RoboDojo-Agent leaderboard (85.87 / 82.81%). Technical report coming soon.
 - *2026.11*: We present **[NereidVLA: Learning to Understand and Navigate the Underwater World](https://arxiv.org/abs/2611.24864)**, now available on arXiv.
 - *2026.09*: We're excited to share **[Heron-World Model](https://scalabot.noetixrobotics.com/blog/wm)**!
 
