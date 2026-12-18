@@ -36,7 +36,7 @@ I am open to long-term research collaborations. If you share my interest in help
 
 # Experience
 
-- *2026.07 - Now*, **Noetix Robotics**, Embodied Intelligence Research Institute, World Model Algorithm Intern, Beijing
+- *2026.07 - 2026.12*, **Noetix Robotics**, Embodied Intelligence Research Institute, World Model Algorithm Intern, Beijing
 - *2025.11 - 2026.07*, **Li Auto**, Foundation Models, Large Language Model Algorithm Intern, Beijing
 
 <span class="anchor" id="projects"></span>
